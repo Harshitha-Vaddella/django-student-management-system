@@ -1,5 +1,5 @@
-
-# 🎓 Student Management System
+<h1 align="center">🎓 Student Management System</h1>
+<h3 align="center">A Django-Based Student Records Management Application</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" />
@@ -131,7 +131,7 @@ http://127.0.0.1:8000/
 
 ## 🖥️ Project Screenshots
 
-🔍 View Student Page
+### 🔍 View Student Page
 
 <img width="1872" height="792" alt="view-student" src="https://github.com/user-attachments/assets/976e3294-bd8a-4d4c-b1e5-3a5a7e107c10" />
 
