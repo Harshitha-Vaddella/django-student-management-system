@@ -23,7 +23,6 @@ This project demonstrates practical knowledge of Django, Python, database operat
 | ➕ Add Student | Register new student details |
 | 👀 View Students | View student records |
 | ✏️ Update Student | Modify existing student information |
-| 🗑️ Delete Student | Remove student records |
 | 📚 Add Marks | Enter student marks |
 | 🗄️ Database Management | Store and manage student information |
 
