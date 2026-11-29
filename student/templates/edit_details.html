@@ -1,0 +1,79 @@
+
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Edit Student Details</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <label>Enter Roll Number:</label>
+    <input type="text" name="roll" required>
+
+    <button type="submit" name="action" value="search">
+        Search
+    </button>
+</form>
+
+{% if student %}
+
+<hr>
+
+<h3>Update Student Information</h3>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <input type="hidden" name="roll" value="{{ student.roll }}">
+
+    <label>Roll Number:</label>
+    <input type="text" value="{{ student.roll }}" readonly>
+    <br><br>
+
+    <label>Name:</label>
+    <input type="text" name="name" value="{{ student.name }}" required>
+    <br><br>
+
+    <label>Age:</label>
+    <input type="number" name="age" value="{{ student.age }}" required>
+    <br><br>
+
+    <label>Course:</label>
+    <input type="text" name="course" value="{{ student.course }}" required>
+    <br><br>
+
+    <h3>Update Marks</h3>
+
+    <label>Telugu:</label>
+    <input type="number" name="telugu" value="{{ marks.telugu|default_if_none:'' }}" required>
+    <br><br>
+
+    <label>English:</label>
+    <input type="number" name="english" value="{{ marks.english|default_if_none:'' }}" required>
+    <br><br>
+
+    <label>Maths:</label>
+    <input type="number" name="maths" value="{{ marks.maths|default_if_none:'' }}" required>
+    <br><br>
+
+    <label>Science:</label>
+    <input type="number" name="science" value="{{ marks.science|default_if_none:'' }}" required>
+    <br><br>
+
+    <button type="submit" name="action" value="update">
+        Update Details
+    </button>
+</form>
+
+{% endif %}
+
+{% if error %}
+    <p style="color:red;">{{ error }}</p>
+{% endif %}
+
+{% if success %}
+    <p style="color:green;">{{ success }}</p>
+{% endif %}
+
+{% endblock %}
