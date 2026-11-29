@@ -1,35 +1,175 @@
-# Student Management System
 
-## Project Overview
-A web-based Student Management System developed
-using Python and Django to manage student records.
+# 🎓 Student Management System
 
-## Technologies Used
-- Python
-- Django
-- HTML
-- CSS
-- SQLite
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-Web_Framework-green?style=for-the-badge&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/Database-SQLite-blue?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" />
+</p>
 
-## Features
-- Add student details
-- View student records
-- Update student details
-- Delete student records
+## 📌 Project Overview
 
-## Installation
+The **Student Management System** is a web-based application developed using **Python and Django** to manage student information efficiently.
 
-1. Clone this repository.
-2. Install dependencies:
+It provides a simple and user-friendly interface that allows users to add, view, update, and delete student records. The application also includes functionality for managing student marks.
 
-   pip install -r requirements.txt
+This project demonstrates practical knowledge of Django, Python, database operations, and web development.
 
-3. Apply migrations:
+## ✨ Features
 
-   python manage.py migrate
+| Feature | Description |
+|---|---|
+| ➕ Add Student | Register new student details |
+| 👀 View Students | View student records |
+| ✏️ Update Student | Modify existing student information |
+| 🗑️ Delete Student | Remove student records |
+| 📚 Add Marks | Enter student marks |
+| 🗄️ Database Management | Store and manage student information |
 
-4. Run the development server:
+## 🛠️ Technologies Used
 
-   python manage.py runserver
+| Technology | Purpose |
+|---|---|
+| 🐍 Python | Backend Programming |
+| 🌐 Django | Web Framework |
+| 🎨 HTML | Frontend Structure |
+| 🖌️ CSS | Web Page Styling |
+| 🗄️ SQLite | Database Management |
+| 🐙 Git & GitHub | Version Control |
 
-5. Open http://127.0.0.1:8000/
+## 📂 Project Structure
+
+```text
+django-student-management-system/
+│
+├── manage.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── studentproject/
+│   ├── __init__.py
+│   ├── settings.py
+│   ├── urls.py
+│   ├── asgi.py
+│   └── wsgi.py
+│
+└── student/
+    ├── __init__.py
+    ├── admin.py
+    ├── apps.py
+    ├── models.py
+    ├── tests.py
+    ├── urls.py
+    ├── views.py
+    │
+    ├── migrations/
+    │
+    └── templates/
+        ├── base.html
+        ├── add_student.html
+        ├── add_marks.html
+        ├── view_student.html
+        └── edit_details.html
+```
+
+## ⚙️ Installation and Setup
+
+Follow these steps to run the project locally.
+
+### 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/Harshitha-Vaddella/django-student-management-system.git
+```
+
+### 2️⃣ Navigate to the Project Folder
+
+```bash
+cd django-student-management-system
+```
+
+### 3️⃣ Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### 4️⃣ Activate Virtual Environment
+
+For Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### 5️⃣ Install Required Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6️⃣ Apply Database Migrations
+
+```bash
+python manage.py migrate
+```
+
+### 7️⃣ Run the Development Server
+
+```bash
+python manage.py runserver
+```
+
+Open your browser and visit:
+
+```text
+http://127.0.0.1:8000/
+```
+
+## 🖥️ Project Screenshots
+
+🔍 View Student Page
+
+<!-- Add your screenshots to a screenshots folder and insert them below. -->
+<img width="1872" height="792" alt="Screenshot (126)" src="https://github.com/user-attachments/assets/07112544-bca9-48e2-a854-ddd106e83153" />
+
+
+<!-- ![Student Management System](screenshots/dashboard.png) -->
+
+## 🚀 Application Modules
+
+- 👨‍🎓 Student Registration
+- 📋 Student Records Management
+- ✏️ Student Details Update
+- 🗑️ Student Record Deletion
+- 📚 Student Marks Management
+
+## 🔮 Future Enhancements
+
+- 🔐 User Login and Authentication
+- 📊 Student Performance Dashboard
+- 🧮 Automatic Marks and Percentage Calculation
+- 📄 Generate Student Report Cards
+- 📥 Export Student Reports to PDF and Excel
+- 🔍 Advanced Student Search and Filtering
+
+## 🎯 Project Purpose
+
+This project was developed to strengthen practical skills in Python programming, Django web development, database management, and building real-world web applications.
+
+It provided hands-on experience with Django models, views, URL routing, templates, and database operations.
+
+## 👩‍💻 Developer
+
+**Harshitha Vaddella**
+
+- GitHub: [Harshitha-Vaddella](https://github.com/Harshitha-Vaddella)
+- Project: [Django Student Management System](https://github.com/Harshitha-Vaddella/django-student-management-system)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
+
+💙 Thank you for visiting my project!
