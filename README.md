@@ -49,23 +49,18 @@ django-student-management-system/
 ├── .gitignore
 │
 ├── studentproject/
-│   ├── __init__.py
 │   ├── settings.py
 │   ├── urls.py
 │   ├── asgi.py
 │   └── wsgi.py
 │
 └── student/
-    ├── __init__.py
+    ├── models.py
+    ├── views.py
+    ├── urls.py
     ├── admin.py
     ├── apps.py
-    ├── models.py
-    ├── tests.py
-    ├── urls.py
-    ├── views.py
-    │
     ├── migrations/
-    │
     └── templates/
         ├── base.html
         ├── add_student.html
@@ -98,10 +93,16 @@ python -m venv venv
 
 ### 4️⃣ Activate Virtual Environment
 
-For Windows:
+For Windows (Command Prompt):
 
 ```bash
 venv\Scripts\activate
+```
+
+For Windows (PowerShell):
+
+```powershell
+.\venv\Scripts\Activate.ps1
 ```
 
 ### 5️⃣ Install Required Dependencies
@@ -132,11 +133,8 @@ http://127.0.0.1:8000/
 
 🔍 View Student Page
 
-<!-- Add your screenshots to a screenshots folder and insert them below. -->
-<img width="1872" height="792" alt="Screenshot (126)" src="https://github.com/user-attachments/assets/07112544-bca9-48e2-a854-ddd106e83153" />
+<img width="1872" height="792" alt="view-student" src="https://github.com/user-attachments/assets/976e3294-bd8a-4d4c-b1e5-3a5a7e107c10" />
 
-
-<!-- ![Student Management System](screenshots/dashboard.png) -->
 
 ## 🚀 Application Modules
 
